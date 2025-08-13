@@ -1,0 +1,2 @@
+feh --auto-reload image.ppm &
+g++ -o result main.cpp && ./result > image.ppm
